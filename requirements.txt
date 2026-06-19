@@ -1,5 +1,5 @@
 pandas
-torch==1.4.0
+torch==2.12.0
 psycopg2-binary==2.8.5
 numpy==1.18.1
 networkx
